@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild the reviewed paper analysis figures from the packaged raw files.
-
+"""
 The distributed package needs no existing caches. Intermediate files are
 generated during this run in a new output folder. Plotting code is unchanged.
 """
