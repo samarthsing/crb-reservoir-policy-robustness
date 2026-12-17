@@ -24,10 +24,7 @@ Alternatively, use Python 3.11 in a virtual environment and install:
 python -m pip install -r requirements.txt
 ```
 
-The pinned packages are a proposed Python 3.11 compatibility environment. They
-have not been verified as a replacement for the exact environment that produced
-every manuscript result. See the reproducibility notes for the versions known
-from the original cluster logs.
+The pinned packages are a proposed Python 3.11 compatibility environment. 
 
 ## Obtain the data
 
@@ -55,8 +52,7 @@ crb_data/
 
 Part 1 supplies `over_historical_data/` and `previous_over_all/`; Part 2 supplies
 `resimulate_over_all/` and `data/`. Keep the internal names and policy/scenario
-structure. The inventory previously reviewed for these archives totals about
-330 GiB before generated outputs, so choose a machine with sufficient space.
+structure. 
 
 The policy sets contain 52 historical policies and 41 re-optimized policies.
 Future simulations cover scenario IDs 0–290; the historical reference uses
@@ -122,17 +118,27 @@ sbatch run_figures_rivanna.sbatch "$HOME/.conda/envs/crb-paper-figures/bin/pytho
 ```
 
 The template uses the study's `quinnlab` allocation. Adapt partition/account and
-resource requests for another cluster or allocation. File parsing and S1
-estimation can be substantial; this example does not establish a runtime bound.
+resource requests for another cluster or allocation.
 
-## Citation, data links, and license
+## Data availability
 
-Add the final paper citation, both published Zenodo dataset DOIs, and an agreed
-software license before the public paper release. The draft `CITATION.cff`
-credits the manuscript authors and currently has no DOI or release date.
+The data supporting this analysis are available in two companion
+Zenodo records:
 
-- Zenodo Part 1: publication link to be added.
-- Zenodo Part 2: publication link to be added.
+- [Part 1: Historical and re-optimized policies](https://zenodo.org/records/25225567)
+  contains `over_historical_data/` and `previous_over_all/`.
+
+- [Part 2: Re-simulated historical policies and climate inputs](https://zenodo.org/records/25228709)
+  contains `resimulate_over_all/` and `data/`.
+
+Download both archives and extract them into the same data directory,
+preserving the folder structure. Both records are required to reproduce
+the full analysis. If files are restricted, obtain access through Zenodo
+before downloading.
+
+Please cite both dataset records when using the complete dataset.
+
+## Citation
 - Paper: final citation/DOI to be added.
 - Software license: not yet selected in this repository draft.
 
