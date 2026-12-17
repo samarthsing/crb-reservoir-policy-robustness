@@ -9,20 +9,6 @@ The raw datasets are distributed separately through two Zenodo records. Add
 their published record URLs/DOIs to `data_sources.json` and this README when
 available. The data are not bundled with this code.
 
-## Status
-
-This is a repository draft assembled from the current figure scripts. Source
-copies are recorded in `source_manifest.json`. The proposed environment pins
-the direct analysis dependencies; it is not an export of the original Rivanna
-environment. Full numerical reproduction on the entire raw dataset has not
-been verified for this repository draft.
-
-An existing timing-convention difference is documented in
-[docs/reproducibility_notes.md](docs/reproducibility_notes.md): the current S1
-script uses an October-start convention, whereas the operational seasonality
-scripts use September 1–August 31. Review that difference before a final paper
-release. The supplied figure source files retain their current calculations.
-
 ## Set up Python
 
 From the repository directory:
