@@ -1,0 +1,17 @@
+{
+  "paper_doi": null,
+  "software_repository_url": null,
+  "part1": {
+    "title": "Historical and re-optimized policies",
+    "zenodo_record_url": null,
+    "doi": null,
+    "directories": ["over_historical_data", "previous_over_all"]
+  },
+  "part2": {
+    "title": "Re-simulated historical policies and climate inputs",
+    "zenodo_record_url": null,
+    "doi": null,
+    "directories": ["resimulate_over_all", "data"]
+  },
+  "note": "Replace null entries with confirmed published URLs/DOIs. Draft upload URLs are not public dataset citations."
+}

@@ -1,0 +1,47 @@
+{
+  "source_copy_policy": "Exact current source bytes; numerical calculations preserved.",
+  "files": [
+    {
+      "path": "code/pareto_front_three_states.py",
+      "original_source": "pareto_front_three_states.py",
+      "bytes": 25580,
+      "sha256": "b18da9459a408ba5a62b68d8298de34e7a152b2b8775249b3963a9dcd974d591"
+    },
+    {
+      "path": "code/s1.py",
+      "original_source": "s1.py",
+      "bytes": 41283,
+      "sha256": "8eae4f2ebdbd377e351b14bb521e903b21f29672f97329bb55c9709047b832aa"
+    },
+    {
+      "path": "code/tda_release_minus_tda_arf_three_panels_optimized_leftspan.py",
+      "original_source": "tda_release_minus_tda_arf_three_panels_optimized_leftspan.py",
+      "bytes": 51042,
+      "sha256": "8c6b353c16f4ab6efbeaa92d130d230526e7459ed655d337de48000aeee6a905"
+    },
+    {
+      "path": "code/tda_redistribution_area_vs_objectives.py",
+      "original_source": "tda_redistribution_area_vs_objectives.py",
+      "bytes": 18036,
+      "sha256": "5b83d836b1d2cd5ace16897f3b8e61fb69239aab6350956463ebb786f9af1ba1"
+    },
+    {
+      "path": "code/storage_system_historical_pareto_vs_robust_future.py",
+      "original_source": "storage_system_historical_pareto_vs_robust_future.py",
+      "bytes": 33627,
+      "sha256": "fbab04f5583e1c91e19a37d5ac16c8e5087fcc0b7e0aedf740a418e90357a1aa"
+    },
+    {
+      "path": "code/hydro_energy_5x2_historical_pareto_vs_robust_future_shared_cmap.py",
+      "original_source": "hydro_energy_5x2_historical_pareto_vs_robust_future_shared_cmap.py",
+      "bytes": 39847,
+      "sha256": "62f39c1c62897b9fdd17a9cc18195f4ee259a57bf723a9f7cf8350d19f25f53c"
+    },
+    {
+      "path": "reproduce_figures.py",
+      "original_source": "outputs/rivanna_raw_reproduction/reproduce_figures.py",
+      "bytes": 7643,
+      "sha256": "295cf7ac67265aa7db58179e326fedb0e0332e0413ebb2f180538ea0fb5aff88"
+    }
+  ]
+}

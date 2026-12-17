@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the associated paper and both Zenodo data records; add their final citations before release."
+type: software
+title: "Analysis code for Columbia River Basin reservoir policy robustness under climate and energy futures"
+authors:
+  - family-names: Singh
+    given-names: Samarth
+  - family-names: Quinn
+    given-names: Julianne
+  - family-names: Wessel
+    given-names: Jacob
+  - family-names: Herman
+    given-names: Jonathan
+  - family-names: Kern
+    given-names: Jordan
+  - family-names: Cuppari
+    given-names: Rosa
+  - family-names: Characklis
+    given-names: Greg
